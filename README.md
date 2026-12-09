@@ -20,6 +20,8 @@ angles, et la marche : chaque angle croisé avec chaque forme simple), et il pè
 
 ## Le montage
 
+![Schéma : ce que le modèle reçoit, sa table de corrélations, le poids de chaque preuve](figures/schema_fr.png)
+
 **L'opérateur.** Poids d'une forme = son lien à la cible, divisé par un plus ses recoupes avec les autres formes ;
 tout est pesé en corrélations. Le *seuil d'écoute* agit sur le lien à la cible et sur les recoupes : sous le seuil,
 une corrélation compte pour zéro ; au-dessus, elle est ramenée entre zéro et un. Une forme sous le seuil n'est pas
@@ -78,6 +80,12 @@ les formes se compensent ; le seuil appris y est ajouté au terme propre de chaq
 vers zéro, car le déduire des liens casse l'inverse. Ce sont deux opérations de nature différente, qui ne filtrent pas
 le bruit de la même façon
 (*L'opérateur de déflation*, version 0.1, annexe G, DOI [10.5281/zenodo.25003112](https://doi.org/10.5281/zenodo.25003112)).
+
+![Les deux pesées sur trois cas](figures/formes_fr.png)
+
+Sur ces trois cas (deux tirages, première grandeur), les deux pesées font jeu égal sur la loi de Coulomb et le pendule ;
+sur l'oscillateur, Cramer gardé fait mieux et son écart entre tirages est plus petit. Deux tirages ne suffisent pas à
+départager davantage. Avec Cramer, le lancement de ces trois cas a pris 364 secondes, contre 587 avec le canon.
 
 L'optimiseur du seuil est partagé par tous les cas d'un même lancement : pour retrouver les chiffres du papier, il
 faut lancer la liste complète d'un seul coup, dans cet ordre. Ce lancement a pris 6 910 secondes (un peu moins de
@@ -160,6 +168,7 @@ Les tableaux bordés de bordeaux du papier sont tirés de ces fichiers.
 | `formes.py` | le dictionnaire automatique de formes |
 | `sc_systemes.py` | les systèmes dynamiques simulés et leurs lectures |
 | `sc_lois.py` | les lois lues à un instant |
+| `figures/` | les images de cette page |
 
 ## Licence
 
@@ -187,6 +196,8 @@ No law is given to the model. It receives measurements and a dictionary of forms
 angles, and the step: each angle crossed with each simple form), and it weighs which ones carry evidence.
 
 ## The setup
+
+![Diagram: what the model receives, its table of correlations, the weight of each piece of evidence](figures/schema_en.png)
 
 **The operator.** Weight of a form = its link to the target, divided by one plus what it shares with the other
 forms; everything is weighed as correlations. The *listening threshold* acts on the link to the target and on the
@@ -245,6 +256,12 @@ compensate, and the learnt threshold is deducted from the links: it decides whic
 system, and forms compensate; the learnt threshold is added to the own term of each form, (R + threshold · I)⁻¹ q, as a
 guard towards zero, because deducting it from the links breaks the inverse. They are two operations of a different nature, which do not filter noise the same way
 (*The Deflation Operator*, version 0.1, appendix G, DOI [10.5281/zenodo.25003112](https://doi.org/10.5281/zenodo.25003112)).
+
+![The two weighings on three cases](figures/formes_en.png)
+
+On these three cases (two draws, first quantity), the two weighings are level on Coulomb's law and the pendulum; on the
+oscillator, guarded Cramer does better and its spread between draws is smaller. Two draws are not enough to tell them
+further apart. With Cramer, the launch of these three cases took 364 seconds, against 587 with the canon.
 
 The threshold optimiser is shared by all cases of one launch: to recover the paper's figures, the full list must be
 launched in one go, in this order. That launch took 6,910 seconds (a little under two hours) on a 12 GB graphics
@@ -328,6 +345,7 @@ The burgundy-ruled tables of the paper are drawn from these files.
 | `formes.py` | the automatic dictionary of forms |
 | `sc_systemes.py` | the simulated dynamical systems and their readings |
 | `sc_lois.py` | the laws read at one instant |
+| `figures/` | the images on this page |
 
 ## License
 
