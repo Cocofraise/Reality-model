@@ -3,7 +3,7 @@
 *English version below.*
 
 Ce dépôt contient le script qui rejoue, avec un seul montage et une seule sortie, les expériences du papier
-« La statistique comme langage de la physique : un modèle de réalité » (Vincent Mathieu Malet), annexe C,
+« Un modèle statistique de la réalité pour l'apprentissage automatique : modélisation du monde en marche avant, régression et prédiction » (Vincent Mathieu Malet), annexe C,
 DOI [10.5281/zenodo.24988366](https://doi.org/10.5281/zenodo.24988366).
 
 ## Ce que fait le script
@@ -179,7 +179,7 @@ Creative Commons Attribution - Pas d'utilisation commerciale 4.0 International (
 # Complete system, unified protocol
 
 This repository holds the script that replays, with a single setup and a single output, the experiments of the paper
-"Statistics as the Language of Physics: a Reality Model" (Vincent Mathieu Malet), Appendix C, DOI
+"A Statistical Model of Reality for Machine Learning: Forward World Modeling, Regression, and Prediction" (Vincent Mathieu Malet), Appendix C, DOI
 [10.5281/zenodo.24988366](https://doi.org/10.5281/zenodo.24988366). The code and its
 comments are in French; this page gives what is needed to run it and read its output.
 
