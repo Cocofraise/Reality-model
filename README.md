@@ -4,7 +4,7 @@
 
 Ce dépôt contient le script qui rejoue, avec un seul montage et une seule sortie, les expériences du papier
 « Un modèle statistique de la réalité pour l'apprentissage automatique : modélisation du monde en marche avant, régression et prédiction » (Vincent Mathieu Malet), annexe C,
-DOI [10.5281/zenodo.24988366](https://doi.org/10.5281/zenodo.24988366).
+DOI [10.5281/zenodo.24988365](https://doi.org/10.5281/zenodo.24988365).
 
 ## Ce que fait le script
 
@@ -79,7 +79,7 @@ compenser, et le seuil appris est déduit des liens : il décide lesquelles parl
 les formes se compensent ; le seuil appris y est ajouté au terme propre de chaque forme, (R + seuil · I)⁻¹ q, comme garde
 vers zéro, car le déduire des liens casse l'inverse. Ce sont deux opérations de nature différente, qui ne filtrent pas
 le bruit de la même façon
-(*L'opérateur de déflation*, version 0.1, annexe G, DOI [10.5281/zenodo.25003112](https://doi.org/10.5281/zenodo.25003112)).
+(*L'opérateur de déflation*, version 1, annexe G, DOI [10.5281/zenodo.25454623](https://doi.org/10.5281/zenodo.25454623)).
 
 ![Les deux pesées sur trois cas](figures/formes_fr.png)
 
@@ -180,7 +180,7 @@ Creative Commons Attribution - Pas d'utilisation commerciale 4.0 International (
 
 This repository holds the script that replays, with a single setup and a single output, the experiments of the paper
 "A Statistical Model of Reality for Machine Learning: Forward World Modeling, Regression, and Prediction" (Vincent Mathieu Malet), Appendix C, DOI
-[10.5281/zenodo.24988366](https://doi.org/10.5281/zenodo.24988366). The code and its
+[10.5281/zenodo.24988365](https://doi.org/10.5281/zenodo.24988365). The code and its
 comments are in French; this page gives what is needed to run it and read its output.
 
 ## What the script does
@@ -255,7 +255,7 @@ The two weighings show two possible uses of the model. The canon weighs each for
 compensate, and the learnt threshold is deducted from the links: it decides which ones speak. Cramer solves the whole
 system, and forms compensate; the learnt threshold is added to the own term of each form, (R + threshold · I)⁻¹ q, as a
 guard towards zero, because deducting it from the links breaks the inverse. They are two operations of a different nature, which do not filter noise the same way
-(*The Deflation Operator*, version 0.1, appendix G, DOI [10.5281/zenodo.25003112](https://doi.org/10.5281/zenodo.25003112)).
+(*The Deflation Operator*, version 1, appendix G, DOI [10.5281/zenodo.25454623](https://doi.org/10.5281/zenodo.25454623)).
 
 ![The two weighings on three cases](figures/formes_en.png)
 
